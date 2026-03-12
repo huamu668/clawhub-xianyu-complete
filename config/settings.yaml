@@ -1,0 +1,33 @@
+# 闲鱼全能运营助手 - 全局配置
+
+# 安全设置
+safety:
+  # 发布频率限制
+  max_publish_per_hour: 5
+  max_publish_per_day: 20
+
+  # 操作间隔随机化（秒）
+  action_delay_min: 3
+  action_delay_max: 10
+
+  # 休息时间（不执行操作）
+  rest_hours:
+    - "23:00-07:00"
+
+  # 行为模拟
+  simulate_human: true
+  random_browsing: true
+
+# 默认设置
+defaults:
+  location: "北京"
+  shipping:
+    - "快递"
+    - "自提"
+  currency: "CNY"
+
+# 日志设置
+logging:
+  level: "INFO"
+  max_files: 30
+  rotation: "daily"
